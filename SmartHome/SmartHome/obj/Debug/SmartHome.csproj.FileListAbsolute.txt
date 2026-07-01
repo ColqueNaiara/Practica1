@@ -1,0 +1,7 @@
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\bin\Debug\SmartHome.exe.config
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\bin\Debug\SmartHome.exe
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\bin\Debug\SmartHome.pdb
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\obj\Debug\SmartHome.csproj.AssemblyReference.cache
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\obj\Debug\SmartHome.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\obj\Debug\SmartHome.exe
+C:\Users\PC-1\source\repos\Practica1\SmartHome\SmartHome\obj\Debug\SmartHome.pdb

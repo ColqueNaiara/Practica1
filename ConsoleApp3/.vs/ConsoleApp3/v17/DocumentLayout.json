@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\source\\repos\\ConsoleApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E87801B-E48B-4FDF-A5A5-F5077757D253}|ConsoleApp3\\ConsoleApp3.csproj|c:\\users\\pc-1\\source\\repos\\consoleapp3\\consoleapp3\\autodrive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E87801B-E48B-4FDF-A5A5-F5077757D253}|ConsoleApp3\\ConsoleApp3.csproj|solutionrelative:consoleapp3\\autodrive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E87801B-E48B-4FDF-A5A5-F5077757D253}|ConsoleApp3\\ConsoleApp3.csproj|c:\\users\\pc-1\\source\\repos\\consoleapp3\\consoleapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E87801B-E48B-4FDF-A5A5-F5077757D253}|ConsoleApp3\\ConsoleApp3.csproj|solutionrelative:consoleapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutoDrive.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\source\\repos\\ConsoleApp3\\ConsoleApp3\\AutoDrive.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\AutoDrive.cs",
+              "ToolTip": "C:\\Users\\PC-1\\source\\repos\\ConsoleApp3\\ConsoleApp3\\AutoDrive.cs",
+              "RelativeToolTip": "ConsoleApp3\\AutoDrive.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAEUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:28:45.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\source\\repos\\ConsoleApp3\\ConsoleApp3\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\Program.cs",
+              "ToolTip": "C:\\Users\\PC-1\\source\\repos\\ConsoleApp3\\ConsoleApp3\\Program.cs",
+              "RelativeToolTip": "ConsoleApp3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:28:23.847Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

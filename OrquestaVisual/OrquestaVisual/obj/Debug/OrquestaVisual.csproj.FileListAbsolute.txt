@@ -1,0 +1,7 @@
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\bin\Debug\OrquestaVisual.exe.config
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\bin\Debug\OrquestaVisual.exe
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\bin\Debug\OrquestaVisual.pdb
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\obj\Debug\OrquestaVisual.csproj.AssemblyReference.cache
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\obj\Debug\OrquestaVisual.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\obj\Debug\OrquestaVisual.exe
+C:\Users\PC-1\source\repos\Practica1\OrquestaVisual\OrquestaVisual\obj\Debug\OrquestaVisual.pdb

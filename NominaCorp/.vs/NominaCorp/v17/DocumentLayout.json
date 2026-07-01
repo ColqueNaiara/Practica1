@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC-1\\source\\repos\\Practica1\\NominaCorp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA36AC9E-3A23-49BB-B88E-78AF125F28FD}|NominaCorp\\NominaCorp.csproj|c:\\users\\pc-1\\source\\repos\\practica1\\nominacorp\\nominacorp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA36AC9E-3A23-49BB-B88E-78AF125F28FD}|NominaCorp\\NominaCorp.csproj|solutionrelative:nominacorp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA36AC9E-3A23-49BB-B88E-78AF125F28FD}|NominaCorp\\NominaCorp.csproj|c:\\users\\pc-1\\source\\repos\\practica1\\nominacorp\\nominacorp\\nominacorp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA36AC9E-3A23-49BB-B88E-78AF125F28FD}|NominaCorp\\NominaCorp.csproj|solutionrelative:nominacorp\\nominacorp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "nominacorp.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\source\\repos\\Practica1\\NominaCorp\\NominaCorp\\nominacorp.cs",
+              "RelativeDocumentMoniker": "NominaCorp\\nominacorp.cs",
+              "ToolTip": "C:\\Users\\PC-1\\source\\repos\\Practica1\\NominaCorp\\NominaCorp\\nominacorp.cs",
+              "RelativeToolTip": "NominaCorp\\nominacorp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T01:04:06.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC-1\\source\\repos\\Practica1\\NominaCorp\\NominaCorp\\Program.cs",
+              "RelativeDocumentMoniker": "NominaCorp\\Program.cs",
+              "ToolTip": "C:\\Users\\PC-1\\source\\repos\\Practica1\\NominaCorp\\NominaCorp\\Program.cs",
+              "RelativeToolTip": "NominaCorp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T01:03:49.961Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
